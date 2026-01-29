@@ -1,5 +1,7 @@
 # Go-To-Position with ROS2 and PX4
 
+<img width="603" height="422" alt="image" src="https://github.com/user-attachments/assets/73bb3876-7e5f-450e-a82b-06d9c6fe777d" />
+
 ## 📋 About This Project
 
 This project implements an **autonomous offboard control system** for PX4-powered drones using ROS2. The system enables the drone to autonomously navigate to specified GPS coordinates using GPS and attitude sensor data for trajectory control and waypoint navigation.
