@@ -1,6 +1,6 @@
 # Go-To-Position with ROS2 and PX4
 
-<img width="603" height="422" alt="image" src="https://github.com/user-attachments/assets/73bb3876-7e5f-450e-a82b-06d9c6fe777d" />
+[Uploading Screencast from 01-29-2026 08:45:14 PM.webm…]()
 
 ## 📋 About This Project
 
