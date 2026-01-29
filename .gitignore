@@ -1,0 +1,44 @@
+# Build and install directories
+build/
+install/
+log/
+.colcon/
+
+# ROS2 specific
+**/*.pyc
+**/__pycache__/
+*.egg-info/
+dist/
+*.egg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.cmake
+
+# Generated files
+*.o
+*.so
+*.a
+*.la
+*.lo
+*.elf
+*.axf
+*.map
+*.lst
+*.lss
+
+# Backup files
+*.bak
+*.backup
+*.orig
