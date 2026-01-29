@@ -1,4 +1,4 @@
-# Go-To-Position with ROS2 and PX4
+# PID Control with PX4 and ROS2
 
 [Screencast from 01-29-2026 08:48:29 PM.webm](https://github.com/user-attachments/assets/c1f1f474-1424-4ede-aa71-f08512484242)
 
