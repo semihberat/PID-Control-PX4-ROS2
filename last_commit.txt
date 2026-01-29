@@ -1,0 +1,13 @@
+Last Commit Date: January 29, 2026
+
+Changes:
+- Added comprehensive README.md with detailed project documentation
+- Added inline comments and documentation to all calculation modules:
+  * pid.hpp - PID controller with mathematical explanations
+  * geographic.hpp - Haversine formula for GPS calculations
+  * quaternion_to_euler.hpp - Quaternion to Euler angle conversion
+- Added detailed comments to offboard_control.cpp main control node
+- Improved code readability for future developers
+
+Project Status: Ready for deployment
+Control Strategy: GPS waypoint navigation with PID velocity control
